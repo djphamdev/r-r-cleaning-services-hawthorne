@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R&R Cleaning Services - House Cleaning Service in Hawthorne, CA 90250</title>
+<meta name="description" content="R&R Cleaning Services, House Cleaning Service serving Hawthorne, CA 90250. Bright and simple - book a clean and see your neighborhoods' trust in one tap.">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<style>
+:root{--accent:#3aa0ff;--bg:#eef6ff;--fg:#f2f3f5;--muted:#9aa0a6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6;overflow-x:hidden}
+#viz{position:fixed;inset:0;width:100%;height:100%;z-index:0;opacity:.5;pointer-events:none}
+.wrap{position:relative;z-index:1;max-width:960px;margin:0 auto;padding:0 22px}
+header{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.brand-logo{max-height:74px;width:auto;margin-bottom:22px;border-radius:10px;background:rgba(255,255,255,.06);padding:8px}
+header .tag{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.85rem;margin-bottom:18px}
+header h1{font-size:clamp(2.4rem,8vw,5rem);line-height:1.02;letter-spacing:-1px;max-width:16ch}
+header p{color:var(--muted);max-width:48ch;margin-top:20px;font-size:1.15rem}
+.hero-img{margin-top:30px;border-radius:16px;max-width:100%;max-height:340px;object-fit:cover;box-shadow:0 18px 50px rgba(0,0,0,.4)}
+.cta{display:inline-block;margin-top:30px;background:var(--accent);color:#07101a;font-weight:800;padding:15px 32px;border-radius:12px;text-decoration:none;font-size:1.05rem}
+section{padding:96px 0;border-top:1px solid rgba(255,255,255,.08)}
+h2{font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:26px}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:24px}
+.card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:26px;backdrop-filter:blur(6px)}
+.card h3{color:var(--accent);margin-bottom:8px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:24px}
+.shot{border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.1)}
+.shot img{width:100%;height:180px;object-fit:cover;display:block}
+.map{margin-top:22px;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.12)}
+.map iframe{width:100%;height:340px;border:0;display:block}
+.socials{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+.soc{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);color:var(--fg);padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+.soc:hover{border-color:var(--accent);color:var(--accent)}
+form{display:flex;flex-direction:column;gap:13px;max-width:440px;margin-top:22px}
+input,textarea{padding:13px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:rgba(0,0,0,.35);color:var(--fg);font-size:1rem}
+footer{position:relative;z-index:1;text-align:center;padding:48px 22px;color:var(--muted);border-top:1px solid rgba(255,255,255,.08)}
+footer a{color:var(--accent);text-decoration:none}
+.reveal{opacity:0;transform:translateY(40px)}
+</style>
+</head>
+<body>
+<canvas id="viz"></canvas>
+<div class="wrap">
+  <header>
+    <img class="brand-logo" src="https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/482214797_1195493389245381_6793000561947503365_n.jpg" alt="R&R Cleaning Services logo" onerror="this.style.display='none'">
+    <div class="tag">Spotless, friendly service</div>
+    <h1>R&R Cleaning Services</h1>
+    <p>Bright and simple - book a clean and see your neighborhoods' trust in one tap.</p>
+    <img class="hero-img" src="https://scontent-sea1-1.xx.fbcdn.net/v/t39.30808-6/304859800_523390149789045_979826833639139621_n.png" alt="R&R Cleaning Services" loading="eager" onerror="this.style.display='none'">
+    <a class="cta" href="#contact">Get in touch</a>
+  </header>
+  <section id="about">
+    <h2 class="reveal">About R&R Cleaning Services</h2>
+    <p class="muted reveal">R&R Cleaning Services is a local House Cleaning Service business serving Hawthorne, CA 90250. This is a preview of a refreshed web presence — built mobile-first, with smooth motion and a design that fits who you are.</p>
+  </section>
+  <section id="services">
+    <h2 class="reveal">What we do</h2>
+    <div class="grid">
+      <div class="card reveal"><h3>Local &amp; trusted</h3><p class="muted">Proudly part of the Hawthorne, CA 90250 community.</p></div>
+      <div class="card reveal"><h3>Easy to reach</h3><p class="muted">Clear contact, no phone tag.</p></div>
+      <div class="card reveal"><h3>Made for mobile</h3><p class="muted">Looks great on every screen.</p></div>
+    </div>
+  </section>
+  <section id="gallery"><h2 class="reveal">Gallery</h2><div class="shots"><div class="shot reveal"><img src="https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/482214797_1195493389245381_6793000561947503365_n.jpg" alt="R&R Cleaning Services photo" loading="lazy" onerror="this.parentNode.style.display='none'"></div><div class="shot reveal"><img src="https://scontent-sea1-1.xx.fbcdn.net/v/t1.6435-9/120793924_1624634831043576_5911721451166549115_n.jpg" alt="R&R Cleaning Services photo" loading="lazy" onerror="this.parentNode.style.display='none'"></div><div class="shot reveal"><img src="https://scontent-sea1-1.xx.fbcdn.net/v/t1.6435-9/120755168_1624634817710244_6052248834770523736_n.jpg" alt="R&R Cleaning Services photo" loading="lazy" onerror="this.parentNode.style.display='none'"></div></div></section>
+  <section id="visit"><h2 class="reveal">Find R&R Cleaning Services</h2>
+      <p class="muted reveal">3843 W 116th St, Hawthorne, CA 90250</p>
+      <div class="map reveal"><iframe src="https://www.google.com/maps?q=3843%20W%20116th%20St%2C%20Hawthorne%2C%20CA%2090250&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+      <a class="cta reveal" href="https://www.google.com/maps/dir/?api=1&destination=3843%20W%20116th%20St%2C%20Hawthorne%2C%20CA%2090250" target="_blank" rel="noopener">Get directions</a>
+      <div class="socials reveal"><a class="soc" href="https://www.facebook.com/RRCLEANINGSRVCS/" target="_blank" rel="noopener">Facebook</a></div>
+    </section>
+  <section id="contact">
+    <h2 class="reveal">Contact R&R Cleaning Services</h2>
+    <p class="muted reveal">Send a quick note and we'll get back to you.</p>
+    <p class="reveal">📞 <a href="tel:(310)654-9946">(310) 654-9946</a></p><p class="reveal">✉️ <a href="mailto:dave.rrcleaningservices@gmail.com">dave.rrcleaningservices@gmail.com</a></p>
+    <form class="reveal" onsubmit="return false">
+      <input type="text" placeholder="Your name" required>
+      <input type="email" placeholder="Your email" required>
+      <textarea rows="4" placeholder="How can we help?"></textarea>
+      <button class="cta" type="submit">Send message</button>
+    </form>
+  </section>
+</div>
+<footer><p>R&R Cleaning Services — Hawthorne, CA 90250 · <a href="https://maps.google.com/maps?q=3843+W+116th+St+Hawthorne+CA+90250" target="_blank" rel="noopener">View on map</a></p></footer>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+gsap.utils.toArray('.reveal').forEach(function(el){
+  gsap.to(el,{opacity:1,y:0,duration:0.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 85%'}});
+});
+gsap.to('header h1',{opacity:1,duration:1.2,ease:'power2.out'});
+
+  const s=new THREE.Scene();const cam=new THREE.PerspectiveCamera(60,innerWidth/innerHeight,0.1,100);cam.position.z=12;
+  const r=new THREE.WebGLRenderer({canvas:document.getElementById('viz'),alpha:true,antialias:true});r.setSize(innerWidth,innerHeight);
+  const grp=new THREE.Group();for(let i=0;i<60;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(Math.random()*0.4+0.1,16,16),new THREE.MeshPhysicalMaterial({color:0x3aa0ff,transmission:0.9,roughness:0.1,transparent:true,opacity:0.6}));m.position.set((Math.random()-0.5)*16,(Math.random()-0.5)*16,(Math.random()-0.5)*6);grp.add(m);}s.add(grp);s.add(new THREE.AmbientLight(0xffffff,0.6));
+  (function a(){grp.rotation.y+=0.003;grp.children.forEach(function(c){c.position.y+=0.01+Math.random()*0.01;if(c.position.y>9)c.position.y=-9;});r.render(s,cam);requestAnimationFrame(a);})();
+  addEventListener('resize',function(){cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();r.setSize(innerWidth,innerHeight);});
+</script>
+</body>
+</html>
